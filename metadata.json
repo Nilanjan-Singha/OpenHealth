@@ -1,0 +1,9 @@
+{
+  "name": "OPENHEALTH",
+  "description": "An AI-powered advocacy engine designed to combat pharmaceutical price gouging through real-time analysis, geospatial tracking, and automated negotiation tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
